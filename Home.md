@@ -1,1 +1,1 @@
-Welcome to the cffi wiki!
+This wiki is currently only used for maintaining a [NEWS](NEWS) log.
