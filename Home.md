@@ -1,1 +1,1 @@
-This wiki is currently only used for maintaining a [NEWS](NEWS) log.
+This wiki is currently only used for maintaining a [NEWS](wiki/NEWS) log.
