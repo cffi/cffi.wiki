@@ -3,7 +3,7 @@
 Released on Feb 25th, 2013.
 
 * _new feature:_ [fsbv](http://repo.or.cz/w/fsbv.git) has been integrated into CFFI, courtesy of Liam Healy. This means we now support passing structs by value via [libffi](http://sourceware.org/libffi/)! **NB:** in order to differentiate between structure passing by value from structure by reference, `(:struct foo)` and `:pointer` should be used. The old way of referring to struct types by bare name is now deprecated.
-* _new feature:_ a new MKCL has been added courtesy of Jean-Claude Beaudoin.
+* _new feature:_ a new MKCL backend has been added courtesy of Jean-Claude Beaudoin.
 * _enhancement:_ the ABCL backend has improved considerably thanks to Mark Evenson and Stas Boukarev.
 * _enhancement:_ the ECL backend now supports multiple linking strategies thanks to Juanjo Garcia-Ripoll.
 * _optimization:_ `foreign-free` is non-consing on SBCL. (Thanks to Stas Boukarev.)
