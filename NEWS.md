@@ -1,6 +1,6 @@
 ## next version
 
-* _bugfix_: the ABCL now loads the required contribs properly.
+* _bugfix_: the ABCL backend now loads the required contribs properly.
 * _bugfix_: the groveller was failing to regenerate its lisp files whenever a grovel- or wrapper-file were modified.
 
 ## version 0.11.0
