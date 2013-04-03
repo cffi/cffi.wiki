@@ -4,7 +4,7 @@ Released on Apr 3rd, 2013.
 
 * _bugfix_: the ABCL backend now loads the required contribs properly.
 * _bugfix_: some callback bugs were fixed in the ACBL backend. (Thanks to Mark Evenson.)
-* _bugfix_: the groveller was failing to regenerate its lisp files whenever a grovel- or wrapper-file were modified.
+* _bugfix_: the groveller was failing to regenerate its lisp files whenever a grovel- or wrapper-file was modified.
 
 ## version 0.11.0
 
