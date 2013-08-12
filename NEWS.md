@@ -1,6 +1,10 @@
+## upcoming
+
+* _enhancement_: foreign functions defined on Allegro CL don't block the heap nor GC anymore.
+
 ## version 0.11.2
 
-Release on June 10th, 2013.
+Released on June 10th, 2013.
 
 * _bugfix_: removed out-of-defpackage exportations to appease SBCL. (Reported by Zach Beane.)
 * _enhancement_: ASDF3-support for the groveller. (Thanks to Faré.)
