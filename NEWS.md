@@ -1,6 +1,6 @@
 ## upcoming
 
-* _enhancement_: foreign functions defined on Allegro CL don't block the heap nor GC anymore.
+* _enhancement_: foreign functions defined on Allegro CL don't block the heap nor GC anymore. (Thanks to Felix Filozov.)
 
 ## version 0.11.2
 
