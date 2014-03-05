@@ -1,4 +1,4 @@
-## version 0.12
+## version 0.12.0
 
 Released on March 5th, 2014.
 
