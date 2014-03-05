@@ -1,6 +1,14 @@
-## upcoming
+## version 0.12
+
+Released on March 5th, 2014.
 
 * _enhancement_: foreign functions defined on Allegro CL don't block the heap nor GC anymore. (Thanks to Felix Filozov.)
+* _enhancement_: `with-foreign-slots` can now bind variables to slot pointers as well as values.
+* _bugfix_: passing strings to functions via cffi-libffi now works.
+* _bugfix_: fixed issue loading libffi on OS X. (Thanks to Camille Troillard.)
+* _enhancement_: the Groveller's `bitfield` syntax has been expanded to match the capabilities of `constantenum`. (Thanks to Nicolas Martyanoff.)
+* _bugfix_: restored the ECL backend. (Reported by Philipp Marek.)
+* _enhancement_: the ABCL backend now support JNA 4.0.0. (Thanks to Mark Evenson.)
 
 ## version 0.11.2
 
