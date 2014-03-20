@@ -7,7 +7,7 @@ Released on March 5th, 2014.
 * _bugfix_: passing strings to functions via cffi-libffi now works.
 * _bugfix_: fixed issue loading libffi on OS X. (Thanks to Camille Troillard.)
 * _enhancement_: the Groveller's `bitfield` syntax has been expanded to match the capabilities of `constantenum`. (Thanks to Nicolas Martyanoff.)
-* _bugfix_: restored the ECL backend. ([lp:1281140],(https://bugs.launchpad.net/cffi/+bug/1281140) reported by Philipp Marek.)
+* _bugfix_: restored the ECL backend. ([lp:1281140](https://bugs.launchpad.net/cffi/+bug/1281140), reported by Philipp Marek.)
 * _enhancement_: the ABCL backend now support JNA 4.0.0. (Thanks to Mark Evenson.)
 
 ## version 0.11.2
