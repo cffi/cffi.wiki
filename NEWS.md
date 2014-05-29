@@ -1,3 +1,10 @@
+## version 0.13.0
+
+Released on May 29th, 2014.
+
+* _enhancement_: cffi-grovel errors are now instances of `grovel-error` rather than `simple-error`. (Thanks to Anton Vodonosov.)
+* _bugfix_: `foreign-funcall` was fixed on ABCL + JNA >= 4.0.0. (Thanks to Cyrus Harmon.)
+
 ## version 0.12.0
 
 Released on March 5th, 2014.
