@@ -1,3 +1,10 @@
+## version 0.14.0
+
+Released on September 21st, 2014.
+
+* _enhancement_: the ABCL backend has been greatly improved. (Thanks to Cyrus Harmon, Mark Evenson and Olof-Joachim Frahm.)
+* _bugfix_: the `:long` type on CCL/Win64 is now correctly sized. (Thanks to Tim Moore.)
+
 ## version 0.13.0
 
 Released on May 29th, 2014.
