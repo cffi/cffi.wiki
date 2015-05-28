@@ -8,7 +8,7 @@ Released on May 28th, 2015.
 * _enhancement_: `close-foreign-library` has been implemented on the ECL backend. (Thanks to Daniel Kochmański.)
 * _optimization_: inline expansions for foreign bitfield types and functions were added. (Thanks to Ryan Pavlik.)
 * _optimization_: an expander for `foreign-enum` was added. (Thanks to Bart Botta.)
-* _bugfix_: invocation of C compilers on Windows and/or ECL was fixed. (Thanks to resttime and Daniel Kochmanski.)
+* _bugfix_: invocation of C compilers on Windows and/or ECL was fixed. (Thanks to resttime and Daniel Kochmański.)
 * _bugfix_: the groveller no longer ignores the `base-type` argument for `constantenum` and `cenum` directives. (Thanks to Mark Cox. [lp:1395242](https://bugs.launchpad.net/cffi/+bug/1395242))
 * _bugfix_: handling of return types with translations within cffi-libffi was fixed. (Thanks to Vadim Penzin.)
 * CFFI now depends on UIOP, ASDF's utility library.
