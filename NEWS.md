@@ -3,6 +3,7 @@
 Released on May 28th, 2015.
 
 * _enhancement_: `pkg-flags` is a new groveller directive for grabbing `pkg-config` cc-flags. (Thanks to Sumant Oemrawsingh.)
+* _enhancement_: `cffi-libffi` uses the aforementioned directive for improved reliability. ([lp:974396](https://bugs.launchpad.net/cffi/+bug/974396))
 * _enhancement_: we attempt to mimic the normal behavior of OS X's `dlopen()` so that the semantics are maintained when using CFFI under codesigned programs such as LispWorks 6. ([lp:1414277](https://bugs.launchpad.net/cffi/+bug/1414277))
 * _enhancement_: `close-foreign-library` has been implemented on the ECL backend. (Thanks to Daniel Kochmański.)
 * _optimization_: inline expansions for foreign bitfield types and functions were added. (Thanks to Ryan Pavlik.)
