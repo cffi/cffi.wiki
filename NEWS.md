@@ -6,6 +6,7 @@ Released on August 4th, 2015.
 * _enhancement_: [CFFI-LIBFFI] support loading 64bit libffi on Windows. (Thanks to Bart Botta)
 * _enhancement_: [CFFI-LIBFFI] add pkg-config-cflags for libffi on Windows/MSYS2
 * _bugfix_: [CORE] fix EXPAND-TO-FOREIGN-DYN-INDIRECT for built-in types. (Thanks to Bart Botta)
+* _bugfix_: [CORE] fix calling foreign functions in compiled fasls on ECL. (Thanks to Daniel Kochmański)
 * _bugfix_: [GROVELER] fix parsing pathnames on Windows. (Thanks to Nikodemus Siivola)
 * _bugfix_: [GROVELER] invoke external programs correctly on ECL. (Thanks to Daniel Kochmański)
 
