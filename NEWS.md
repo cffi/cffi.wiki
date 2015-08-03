@@ -1,3 +1,14 @@
+## Version 0.15.1
+
+Released on August 4th, 2015.
+
+* _enhancement_: [CORE] add support for C99 _Bool type
+* _enhancement_: [CFFI-LIBFFI] support loading 64bit libffi on Windows
+* _enhancement_: [CFFI-LIBFFI] add pkg-config-cflags for libffi on Windows/MSYS2
+* _bugfix_: [CORE] fix EXPAND-TO-FOREIGN-DYN-INDIRECT for built-in types
+* _bugfix_: [GROVELER] fix parsing pathnames on Windows
+* _bugfix_: [GROVELER] invoke external programs correctly on ECL
+
 ## version 0.15.0
 
 Released on May 28th, 2015.
