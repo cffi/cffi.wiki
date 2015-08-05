@@ -2,7 +2,7 @@
 
 Released on August 5th, 2015.
 
-* _enhancement_: new type `:bool` type that converts between Lisp boolean and C99 _Bool
+* _enhancement_: new type `:bool` type that converts between Lisp boolean and C99 _Bool.
 * _enhancement_: support loading 64bit libffi on Windows. (Thanks to Bart Botta.)
 * _bugfix_: fix `expand-to-foreign-dyn-indirect` for built-in types. (Thanks to Bart Botta.)
 * _bugfix_: fix calling foreign functions in compiled fasls on ECL. (Thanks to Daniel Kochmański.)
