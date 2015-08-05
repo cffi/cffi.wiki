@@ -2,13 +2,12 @@
 
 Released on August 5th, 2015.
 
-* _enhancement_: [CORE] add support for C99 _Bool type
-* _enhancement_: [CFFI-LIBFFI] support loading 64bit libffi on Windows. (Thanks to Bart Botta)
-* _enhancement_: [CFFI-LIBFFI] add pkg-config-cflags for libffi on Windows/MSYS2
-* _bugfix_: [CORE] fix EXPAND-TO-FOREIGN-DYN-INDIRECT for built-in types. (Thanks to Bart Botta)
-* _bugfix_: [CORE] fix calling foreign functions in compiled fasls on ECL. (Thanks to Daniel Kochmański)
-* _bugfix_: [GROVELER] fix parsing pathnames on Windows. (Thanks to Nikodemus Siivola)
-* _bugfix_: [GROVELER] invoke external programs correctly on ECL. (Thanks to Daniel Kochmański)
+* _enhancement_: new type `:bool` type that converts between Lisp boolean and C99 _Bool
+* _enhancement_: support loading 64bit libffi on Windows. (Thanks to Bart Botta.)
+* _bugfix_: fix `expand-to-foreign-dyn-indirect` for built-in types. (Thanks to Bart Botta.)
+* _bugfix_: fix calling foreign functions in compiled fasls on ECL. (Thanks to Daniel Kochmański.)
+* _bugfix_: fix pathname parsing on Windows. (Thanks to Nikodemus Siivola.)
+* _bugfix_: groveller now invokes external programs correctly on ECL. (Thanks to Daniel Kochmański.)
 
 ## version 0.15.0
 
