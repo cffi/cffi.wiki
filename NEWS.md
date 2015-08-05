@@ -1,4 +1,4 @@
-## Version 0.15.1
+## Version 0.16.0
 
 Released on August 4th, 2015.
 
