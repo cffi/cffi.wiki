@@ -1,6 +1,6 @@
 ## Version 0.16.0
 
-Released on August 4th, 2015.
+Released on August 5th, 2015.
 
 * _enhancement_: [CORE] add support for C99 _Bool type
 * _enhancement_: [CFFI-LIBFFI] support loading 64bit libffi on Windows. (Thanks to Bart Botta)
