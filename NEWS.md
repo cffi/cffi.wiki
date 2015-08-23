@@ -1,3 +1,10 @@
+## Version 0.16.1
+
+Released on August 23rd, 2015.
+
+* _bugfix_: the groveller is now able to process output coming from subprocesses on CLISP, which notably allows it to use the output of pkg-config. (Thanks to Daniel Kochmański.)
+* _enhancement_: uffi-compat now runs on ECL. (Thanks to Daniel Kochmański.)
+
 ## Version 0.16.0
 
 Released on August 5th, 2015.
