@@ -8,7 +8,7 @@ Because my knowledge of macroexpansion and CFFI is not deep enough to get to wor
 
 # Who
 
-This initiative was created by attila@lendvai.name
+This initiative was created by attila@lendvai.name and inspired by cl-autowrap.
 
 # How
 
