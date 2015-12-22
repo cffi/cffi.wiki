@@ -6,11 +6,16 @@ This is a proposal to simplify the CFFI access API and make type declarations op
 
 Because my knowledge of macroexpansion and CFFI is not deep enough to get to work on this, so i'm inviting readers to help sketch up an implementation plan here that is feasible and detailed enough to get to work on it.
 
-# Who
-
-This initiative was created by attila@lendvai.name and inspired by cl-autowrap.
-
 # How
+
+The discussion on the mailing list: http://thread.gmane.org/gmane.lisp.cffi.devel/2882
+
+## Feature that would be nice to have
+
+* Optional wrapping of foreign SAP's with lisp objects to enable runtime type checks, method dispatch, finalizers
+* Type derivation so that the FFI type only needs to be specified at a few places
+* Clear semantics of pointer dereference
+* Slime syntax highlight for FFI calls. Through a special syntax (in cl-autowrap ```c-ref```, ```c-fun```, etc)? Or something similar to the coloring of readtime conditions?
 
 ## Idea 1: use macrolet's (and/or symbol-macrolet's)
 
@@ -35,6 +40,14 @@ Access macros could know about each other and do some lookahead to extract the t
 
 This opens up a big can of worms that may make the whole thing not worthwhile. Or maybe just in a limited form where the toplevel API calls start walking downwards.
 
+## Idea 3: use custom ```declare``` forms
+
+Use something like ```(declare (cffi-type var :int))``` and macros could access the environment to look up these type annotations.
+
+## Idea 4: sb-alien
+
+Port SBCL's sb-alien to use CFFI-SYS?
+
 ## Rejected ideas
 
 ### A common 'var-type-of' accessor ```macrolet```
@@ -48,3 +61,5 @@ This would pollute the package with symbols and i'm not sure it's easy to force 
 # Precedents
 
 The ```c-ref``` macro in https://github.com/rpav/cl-autowrap/blob/master/plus-c/plus-c.lisp#L54 does something like this, and the cl-autowrap package in general has some of this implemented.
+
+
