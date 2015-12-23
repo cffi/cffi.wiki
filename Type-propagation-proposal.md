@@ -14,7 +14,13 @@ The discussion on the mailing list: http://thread.gmane.org/gmane.lisp.cffi.deve
 
 * Optional wrapping of foreign SAP's with lisp objects to enable runtime type checks, method dispatch, finalizers
 * Type derivation so that the FFI type only needs to be specified at a few places
-* Clear semantics of pointer dereference
+* Clear semantics of pointer dereference; e.g. I think this should signal an error:
+```
+CFFI-TESTS> (defcfun zork :void (x (:pointer (:struct foo))))
+CFFI-TESTS> (defcstruct foo (slot :int))
+CFFI-TESTS> (with-foreign-object (x '(:struct foo))
+              (zork x))
+```
 * Slime syntax highlight for FFI calls. Through a special syntax (in cl-autowrap ```c-ref```, ```c-fun```, etc)? Or something similar to the coloring of readtime conditions?
 
 ## Idea 1: use macrolet's (and/or symbol-macrolet's)
