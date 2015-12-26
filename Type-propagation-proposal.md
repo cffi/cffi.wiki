@@ -21,6 +21,12 @@ CFFI-TESTS> (defcstruct foo (slot :int))
 CFFI-TESTS> (with-foreign-object (x '(:struct foo))
               (zork x))
 ```
+And this, or its equivalent, should work without the ```mem-ref```'s:
+```
+(with-foreign-object (i :char)
+  (setf (mem-ref i :char) (char-code #\a))
+  (toupper (cffi:mem-ref i :char)))
+```
 * Slime syntax highlight for FFI calls. Through a special syntax (in cl-autowrap ```c-ref```, ```c-fun```, etc)? Or something similar to the coloring of readtime conditions?
 
 ## Idea 1: use macrolet's (and/or symbol-macrolet's)
