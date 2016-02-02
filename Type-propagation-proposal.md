@@ -10,7 +10,7 @@ Because my knowledge of macroexpansion and CFFI is not deep enough to get to wor
 
 The discussion on the mailing list: http://thread.gmane.org/gmane.lisp.cffi.devel/2882
 
-## Feature that would be nice to have
+## Features that would be nice to have
 
 * Optional wrapping of foreign SAP's with lisp objects to enable runtime type checks, method dispatch, finalizers
 * Type derivation so that the FFI type only needs to be specified at a few places
@@ -28,6 +28,20 @@ And this, or its equivalent, should work without the ```mem-ref```'s:
   (toupper (cffi:mem-ref i :char)))
 ```
 * Slime syntax highlight for FFI calls. Through a special syntax (in cl-autowrap ```c-ref```, ```c-fun```, etc)? Or something similar to the coloring of readtime conditions?
+
+* Proper handling of arrays; e.g. consider this:
+```
+(defcenum (numeros :int)
+  (:one 1)
+  :two)
+
+(defcstruct numeros-in-struct
+  (numeros-slot numeros :count 2))
+```
+
+What should be the return value of ```(cffi:foreign-slot-value x '(:struct numeros-in-struct) 'numeros-slot)```?
+
+And through what API can the second element be reached?
 
 ## Idea 1: use macrolet's (and/or symbol-macrolet's)
 
