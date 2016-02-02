@@ -16,8 +16,8 @@ The discussion on the mailing list: http://thread.gmane.org/gmane.lisp.cffi.deve
 * Type derivation so that the FFI type only needs to be specified at a few places
 * Clear semantics of pointer dereference; e.g. I think this should signal an error:
 ```
-CFFI-TESTS> (defcfun zork :void (x (:pointer (:struct foo))))
 CFFI-TESTS> (defcstruct foo (slot :int))
+CFFI-TESTS> (defcfun zork :void (x (:pointer (:struct foo))))
 CFFI-TESTS> (with-foreign-object (x '(:struct foo))
               (zork x))
 ```
