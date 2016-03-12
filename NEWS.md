@@ -1,3 +1,11 @@
+## Version 0.17.1
+
+Released on March 12th, 2016.
+
+* _bugfix_: restored the `:sizet` type.
+* _bugfix_: fixed some regressions in `defcenum`.
+* _bugfix_: the cffi-toolchain system depends on cffi, but it wasn't explicit in the ASDF system.
+
 ## Version 0.17.0
 
 Released on February 19th, 2016.
