@@ -1,3 +1,12 @@
+## Version 0.19.0
+
+Released on June 27th, 2017.
+
+* _new feature_: a new CFFI-SYS backend for Clasp has been added, courtesy of Frank Gröninger.
+* _enhancement_: `cffi/c2ffi` now handles anonymous `enum`s properly, properly parses double float constants and has a new facility, `callback-factory`, that allows users to customize form generation. (Thanks to Chris Bagley.)
+* _enhancement_: various improvements to `cffi-toolchain`. (Thanks to François-René Rideau.)
+* _bugfix_: foreign library alternatives are now searched taking into account the `search-path` provided to `load-foreign-library` (or equivalently specified via `define-foreign-library`). (Thanks to Pavel Korolev.)
+
 ## Version 0.18.0
 
 Released on October 15th, 2016.
