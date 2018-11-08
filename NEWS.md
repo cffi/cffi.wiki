@@ -1,3 +1,15 @@
+## Version 0.20.0
+* _new feature_: a new grovel directive, `feature` has been added. It allows items to be added to `*features*` or
+  another list if specified c preprocessor macros are defined.
+* _new feature_: add support for variadic c functions. Functions `foreign-funcall-varargs` and 
+  `foreign-funcall-pointer-varargs` are now exported.
+* _enhancement_: Arguments to `make-array` can be specified when using `foreign-array-to-lisp`. 
+* _enhancement_: Update ASDF usage according to ASDF guidelines.
+* _enhancement_: Improve the backend for ecl
+* _bugfix_: `:cc-flags` in ASDF now works properly.
+* _bugfix_: Better handling of include paths and foreign library paths.
+
+
 ## Version 0.19.0
 
 Released on June 27th, 2017.
