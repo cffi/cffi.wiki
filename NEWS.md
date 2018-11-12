@@ -1,14 +1,16 @@
 ## Version 0.20.0
-* _new feature_: a new grovel directive, `feature` has been added. It allows items to be added to `*features*` or
-  another list if specified c preprocessor macros are defined.
-* _new feature_: add support for variadic c functions. Functions `foreign-funcall-varargs` and 
-  `foreign-funcall-pointer-varargs` are now exported.
-* _enhancement_: Arguments to `make-array` can be specified when using `foreign-array-to-lisp`. 
-* _enhancement_: Update ASDF usage according to ASDF guidelines.
-* _enhancement_: Improve the backend for ecl
-* _bugfix_: `:cc-flags` in ASDF now works properly.
-* _bugfix_: Better handling of include paths and foreign library paths.
 
+Released on November 12th, 2018.
+
+* _new feature_: a new grovel directive, `feature`, has been added. It allows items to be added to `*features*` or another list if specified c preprocessor macros are defined. (Courtesy of Stuart Dilts.)
+* _new feature_: improve support for variadic functions. Functions `foreign-funcall-varargs` and 
+  `foreign-funcall-pointer-varargs` are now exported.
+* _enhancement_: arguments to `make-array` can be specified when using `foreign-array-to-lisp`. 
+* _enhancement_: update ASDF usage according to ASDF guidelines.
+* _enhancement_: improved the ECL backend with proper varargs support and updated manual and test suite to reflect ECL's improved support for callbacks, long long types and Unicode. (Courtesy of Daniel Kochmanski.)
+* _enhancement_: increase chances of finding libffi headers on FreeBSD.
+* _bugfix_: the groveller's `:cc-flags` ASDF option has been restored and is not ignored when CFLAGS is set. (Thanks to Stuart Dilts and Stas Boukarev.)
+* _bugfix_: handle pathnames within `define-foreign-library definitions`. ([lp#1720626](https://bugs.launchpad.net/cffi/+bug/1720626))
 
 ## Version 0.19.0
 
