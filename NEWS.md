@@ -1,3 +1,11 @@
+## Version 0.20.1
+
+Released on May 29th, 2019.
+
+* _enhancement_: add support for libffi.so.7.
+* _enhancement_: include MacPorts's `lib/` in `darwin-fallback-library-path`.
+* _bugfix_: handle ECL's ASDF 3.1.8.
+
 ## Version 0.20.0
 
 Released on November 12th, 2018.
