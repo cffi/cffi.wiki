@@ -1,3 +1,22 @@
+## Version 0.22.0
+
+Released on May 11th, 2020.
+
+* _bugfix_: apply translations to struct typedefs. (Madhu)
+* _bugfix_: handle recent SBCL versions that no longer push `:sb-linkable-runtime` to `*features*`. ([lp#1866386](https://bugs.launchpad.net/bugs/1866386))
+* _new feature_: `defcenum` now accepts a new `:allow-undeclared-values`. (Shinmera)
+* _bugfix_: minor adjustments to cffi/c2ffi and cffi-tests for LispWorks. ([lp#1876713](https://bugs.launchpad.net/bugs/1876713), [lp#1877156](https://bugs.launchpad.net/bugs/1877156))
+
+## Version 0.21.0
+
+Released on Jan 24th, 2020.
+
+* _bugfix_: use libtool on macOS. (Ed Langley)
+* _bugfix_: fix varargs on ABCL. (Cyrus Harmon)
+* _bugfix_: load shared libraries on SBCL without threads on macOS. (Mark Skilbeck)
+* _enhancement_: add compiler macro for `inc-pointer`. (Stelian Ionescu)
+* _bugfix_: handle recent SBCL versions that no longer push `:linkage-table` to `*features*`.
+
 ## Version 0.20.1
 
 Released on May 29th, 2019.
