@@ -1,3 +1,11 @@
+## Version 0.23.0
+
+Released on July 10th, 2020.
+
+* _feature_: DEFINE-FOREIGN-LIBRARY has a new keyword arg `:canary`, to allow detecting statically compiled libraries
+* _feature_: ABCL now implements MAKE-SHAREABLE-BYTE-VECTOR
+* _bugfix_: the ASDF class `:c-file` now correctly passes `:cflags` to the C compiler instead of ignoring them
+
 ## Version 0.22.0
 
 Released on May 11th, 2020.
