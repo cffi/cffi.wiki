@@ -5,6 +5,7 @@ Released on July 10th, 2020.
 * _feature_: DEFINE-FOREIGN-LIBRARY has a new keyword arg `:canary`, to allow detecting statically compiled libraries
 * _feature_: ABCL now implements MAKE-SHAREABLE-BYTE-VECTOR
 * _bugfix_: the ASDF class `:c-file` now correctly passes `:cflags` to the C compiler instead of ignoring them
+* _bugfix_: avoid --export-dynamic on Solaris because the flag is unsupported and its intended effect is the default
 
 ## Version 0.22.0
 
