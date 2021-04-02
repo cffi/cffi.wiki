@@ -1,8 +1,23 @@
+## Version 0.24.0
+
+Released on April 2nd, 2021.
+
+* _bugfix_: callbacks with stdcall calling convention were not taking effect on SBCL. ([lp#1890671](https://bugs.launchpad.net/bugs/1890671))
+* _enhancement_: optimize cycle checking in `parse-type`, which is sometimes invoked at runtime.
+* _enhancement_: uffi-compat converts UFFI types to CFFI types at macro-expansion time when possible, improving performance.
+* _feature_: new built-in types `:size`, `:ssize`, `:intptr`, `:uintptr`, `:ptrdiff` and `:offset`. (Shinmera)
+* _bugfix_: fixed loading/closing of foreign libraries on sbcl/macosx. (Stas Boukarev)
+* _enhancement_: optimized type lookups. (Paul F. Dietz)
+* _enhancement_: adapted to macOS Big Sur's new constraints on framework loading. [lp#1906982](https://bugs.launchpad.net/bugs/1906982)) (ellisvelo)
+* _bugfix_: fixed the edge case of empty structure/union definitions. (Stuart Dilts)
+* _enhancement_: `load-foreign-library` now looks for libraries also in `/opt/homebrew/lib` when on macosx/arm64. (Cyrus Harmon)
+* _enhancement_: the groveller's `:auto` type is now able to detect floats and doubles. (Salad Tea)
+
 ## Version 0.23.0
 
 Released on July 10th, 2020.
 
-* _feature_: DEFINE-FOREIGN-LIBRARY has a new keyword arg `:canary`, to allow detecting statically compiled libraries
+* _feature_: `define-foreign-library`D has a new keyword arg `:canary`, to allow detecting statically compiled libraries
 * _feature_: ABCL now implements MAKE-SHAREABLE-BYTE-VECTOR
 * _bugfix_: the ASDF class `:c-file` now correctly passes `:cflags` to the C compiler instead of ignoring them
 * _bugfix_: avoid --export-dynamic on Solaris because the flag is unsupported and its intended effect is the default
