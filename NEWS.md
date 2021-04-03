@@ -1,3 +1,9 @@
+## Version 0.24.1
+
+Released on April 3rd, 2021.
+
+* _bugfix_: reverted the groveller's newly introduced support for floats and doubles in the `:auto` type. ([lp#1922428](https://bugs.launchpad.net/bugs/1922428))
+
 ## Version 0.24.0
 
 Released on April 2nd, 2021.
