@@ -14,7 +14,7 @@ Released on April 2nd, 2021.
 * _feature_: new built-in types `:size`, `:ssize`, `:intptr`, `:uintptr`, `:ptrdiff` and `:offset`. (Shinmera)
 * _bugfix_: fixed loading/closing of foreign libraries on sbcl/macosx. (Stas Boukarev)
 * _enhancement_: optimized type lookups. (Paul F. Dietz)
-* _enhancement_: adapted to macOS Big Sur's new constraints on framework loading. [lp#1906982](https://bugs.launchpad.net/bugs/1906982)) (ellisvelo)
+* _enhancement_: adapted to macOS Big Sur's new constraints on framework loading. ([lp#1906982](https://bugs.launchpad.net/bugs/1906982)) (ellisvelo)
 * _bugfix_: fixed the edge case of empty structure/union definitions. (Stuart Dilts)
 * _enhancement_: `load-foreign-library` now looks for libraries also in `/opt/homebrew/lib` when on macosx/arm64. (Cyrus Harmon)
 * _enhancement_: the groveller's `:auto` type is now able to detect floats and doubles. (Salad Tea)
